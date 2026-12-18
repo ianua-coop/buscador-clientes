@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node dev-server.js"
+    "dev": "node dev-server.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

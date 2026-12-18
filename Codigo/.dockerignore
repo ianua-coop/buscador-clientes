@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+.env.*
+credentials.json
+oauth-client.json
+oauth-client*.json
+client_secret*.json
+.vercel
+dev-server.js
+scripts
+*.md
